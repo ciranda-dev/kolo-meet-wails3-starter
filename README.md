@@ -1,7 +1,7 @@
 # Kolo Meet, Wails 3 starter
 
 [![status: beta](https://img.shields.io/badge/status-beta-orange)](CHANGELOG.md)
-[![license: Apache-2.0](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
+[![license: MIT OR Apache-2.0](https://img.shields.io/badge/license-MIT%20OR%20Apache--2.0-blue)](LICENSE)
 [![go: 1.26+](https://img.shields.io/badge/go-1.26%2B-00ADD8)](go.mod)
 [![wails: 3](https://img.shields.io/badge/wails-3-DF0000)](go.mod)
 
@@ -70,4 +70,4 @@ frontend/src/                 done: the window (React)
 ## Learn more
 
 - [Each stub, its step and its finished file](docs/solutions.md), [build and test](docs/build-and-test.md), [security notes](docs/security.md)
-- [Changelog](CHANGELOG.md), [security policy](SECURITY.md), [license](LICENSE) (Apache-2.0)
+- [Changelog](CHANGELOG.md), [security policy](SECURITY.md), license: [Apache-2.0](LICENSE) or [MIT](LICENSE-MIT), at your option
